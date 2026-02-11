@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Add font family */
+body {
+  font-family: 'Poppins', sans-serif; /* Apply the new font */
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+/* Autofill: Dark background, editable text */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #0f1b2d inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Remove weird transition hack that blocks editing */
+input:-webkit-autofill:focus {
+  transition: none !important;
+}
+
